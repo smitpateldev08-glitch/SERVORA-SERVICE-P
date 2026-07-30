@@ -1,0 +1,61 @@
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap');
+
+  /* 🌐 Tailwind CSS v4 Global Framework Injection Engine */
+  @import "tailwindcss";
+
+  /* 🎨 Theme Extension Configuration according to Tailwind v4 Specifications */
+  @theme {
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  /* 🏢 Global Element Core Layer Rules Overriding Natively */
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f9fafb; /* bg-gray-50 */
+    color: #1f2937; /* text-gray-800 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom input structures transition tracking consistency */
+  input, select, textarea {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 200ms;
+  }
+
+  /* Custom Native Scrollbar Track & Thumb for Premium UX/UI Consistency */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background-color: #f3f4f6; /* bg-gray-100 */
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: #e9d5ff; /* bg-purple-200 */
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: #d8b4fe; /* bg-purple-300 */
+  }
+
+  /* 🎬 Custom Utility Definitions according to Tailwind v4 Rules */
+  @utility fade-in-up {
+    animation: fadeInUp 0.5s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }

@@ -1,0 +1,21 @@
+@reference "tailwindcss";
+
+.auth-box-notice {
+    border-top: 1px solid #e0e0e0;
+    margin-top: auto;
+}
+
+.auth-btn-toggle {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600; /* Fixed 6px weight bug to real font numeric metric */
+    transition: background 0.2s ease-in-out;
+}
+
+.auth-btn-toggle:hover {
+    background-color: #4338ca;
+}

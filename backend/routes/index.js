@@ -1,0 +1,13 @@
+export { default as authRoutes } from './authRoutes.js';
+export { default as userRoutes } from './userRoutes.js';
+export { default as adminRoutes } from './adminRoutes.js';
+export { default as chatRoutes } from './chatRoutes.js';
+export { default as categoryRoutes } from './categoryRoutes.js';
+export { default as subcategoryRoutes } from './subcategoryRoutes.js';
+export { default as providerRoutes } from './providerRoutes.js';
+export { default as serviceRoutes } from './serviceRoutes.js';
+export { default as bookingRoutes } from './bookingRoutes.js';
+export { default as reviewRoutes } from './reviewRoutes.js';
+export { default as paymentRoutes } from './paymentRoutes.js';
+export { default as contactRoutes } from './contactRoutes.js';
+export { default as profileRoutes } from './profileRoutes.js';

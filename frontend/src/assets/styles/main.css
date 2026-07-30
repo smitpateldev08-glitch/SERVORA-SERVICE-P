@@ -1,0 +1,26 @@
+@reference "tailwindcss";
+
+/* Universal Setup and Layout Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    overflow-x: hidden;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Framework Directives Integration */
+.main-content {
+    background-color: #f9fafb; /* Safe CSS substitute for @apply bg-gray-50 */
+}
